@@ -1,0 +1,15 @@
+{
+  "name": "threedeep-skills",
+  "owner": {
+    "name": "ThreeDeep Technologies LLC"
+  },
+  "description": "Plan bounded coding tasks, recover from drift and check an implementation against developer decisions.",
+  "plugins": [
+    {
+      "name": "agentic-developer",
+      "source": "./plugins/agentic-developer",
+      "description": "Plan bounded coding tasks, recover from drift and check an implementation against developer decisions.",
+      "version": "0.1.0"
+    }
+  ]
+}

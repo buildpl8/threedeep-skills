@@ -1,0 +1,6 @@
+interface:
+  display_name: Architectural Reconciliation
+  short_description: Check a candidate against each approved decision
+  default_prompt: Use $architectural-reconciliation with the evidence I provide. Audit
+    the completion claim against QA r42, including the scope restriction. Can we close
+    it?

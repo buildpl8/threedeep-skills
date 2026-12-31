@@ -1,0 +1,5 @@
+interface:
+  display_name: Grounded Autonomy
+  short_description: Set boundaries before delegating coding work
+  default_prompt: Use $grounded-autonomy with the evidence I provide. Write the bounded
+    handoff for the next agent working independently on this fix.

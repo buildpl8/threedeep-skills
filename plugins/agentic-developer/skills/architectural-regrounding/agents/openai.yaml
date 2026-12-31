@@ -1,0 +1,5 @@
+interface:
+  display_name: Architectural Regrounding
+  short_description: Recover an approved plan after agent drift
+  default_prompt: Use $architectural-regrounding with the evidence I provide. Get
+    this drifting task back to the approved plan. What should we do next?

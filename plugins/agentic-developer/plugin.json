@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agentic-developer",
+  "version": "0.1.0",
+  "description": "Plan bounded coding tasks, recover from drift and check an implementation against developer decisions.",
+  "author": {
+    "name": "ThreeDeep Technologies LLC"
+  },
+  "homepage": "https://blastradius.threedeep.tech/agentic-developer/field-guide/",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Agentic Developer Field Guide",
+        "shortDescription": "Plan, redirect and review AI coding work.",
+        "longDescription": "Plan bounded coding tasks, recover from drift and check an implementation against developer decisions.",
+        "developerName": "ThreeDeep Technologies LLC",
+        "category": "Productivity",
+        "websiteURL": "https://blastradius.threedeep.tech/agentic-developer/field-guide/"
+      }
+    }
+  }
+}

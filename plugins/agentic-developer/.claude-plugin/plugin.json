@@ -1,0 +1,8 @@
+{
+  "name": "agentic-developer",
+  "version": "0.1.0",
+  "description": "Plan bounded coding tasks, recover from drift and check an implementation against developer decisions.",
+  "author": {
+    "name": "ThreeDeep Technologies LLC"
+  }
+}
